@@ -16,3 +16,4 @@ runs/
 
 # OS
 .DS_Store
+.env.local
