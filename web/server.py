@@ -71,6 +71,12 @@ async def index():
     return FileResponse(WEB_DIR / "static" / "index.html")
 
 
+@app.get("/health")
+async def health():
+    """健康检查端点。"""
+    return {"status": "ok"}
+
+
 @app.get("/api/runs")
 async def list_runs():
     """列出所有 runs。"""
@@ -252,5 +258,7 @@ async def generate_video(run_id: str, platform: str = "douyin"):
 
 
 if __name__ == "__main__":
+    import os
     import uvicorn
-    uvicorn.run(app, host="0.0.0.0", port=8000)
+    port = int(os.environ.get("PORT", 8000))
+    uvicorn.run(app, host="0.0.0.0", port=port)

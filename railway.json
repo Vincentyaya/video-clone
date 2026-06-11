@@ -5,7 +5,7 @@
   },
   "deploy": {
     "startCommand": "cd web && python server.py",
-    "healthcheckPath": "/api/runs",
+    "healthcheckPath": "/health",
     "healthcheckTimeout": 100,
     "restartPolicyType": "ON_FAILURE",
     "restartPolicyMaxRetries": 3

@@ -45,7 +45,11 @@
       "Bash(ffmpeg -i \"/Users/vincentya/Files/GeekVincent/Claude/runs/20260610_123221_小猫李哈哈说我还真就不客气 #猫 #萌宠 #李哈哈一家 \\(4\\)/publish_package/video.mp4\" -vf \"select='eq\\(n\\\\,0\\)+eq\\(n\\\\,150\\)+eq\\(n\\\\,300\\)+eq\\(n\\\\,450\\)+eq\\(n\\\\,600\\)+eq\\(n\\\\,900\\)',scale=360:640\" -fps_mode vframe -frames:v 6 /tmp/video_frames_%02d.png)",
       "Bash(ffmpeg -i \"/Users/vincentya/Files/GeekVincent/Claude/runs/20260610_123221_小猫李哈哈说我还真就不客气 #猫 #萌宠 #李哈哈一家 \\(4\\)/publish_package/video.mp4\" -ss 00:00:05 -vframes 1 -vf scale=360:640 /tmp/frame1.png -y)",
       "Bash(git init:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(gh auth:*)",
+      "Bash(git remote:*)",
+      "Bash(git push:*)"
     ]
   }
 }
